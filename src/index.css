@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+/* clerk user button adjust  */
+.cl-avatarBox{
+  width: 2.5rem;
+  height: 2.5em;
+}
+.swiper-pagination-bullet {
+  width: 8px !important;
+  height: 8px !important;
+  background-color: #64748b !important; /* slate-500 */
+  opacity: 0.6 !important;
+}
+
+.swiper-pagination-bullet-active {
+  width: 20px !important;
+  border-radius: 9999px !important;
+  background-color: #fbbf24 !important; /* amber-400 */
+  opacity: 1 !important;
+}
